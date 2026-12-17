@@ -1,4 +1,4 @@
-![kohl7614 — applied AI, LLM agents, retrieval and learning-guided planning](assets/banner.webp)
+![kohl7614 — applied AI, LLM agents, retrieval and learning-guided planning](assets/banner-lilac-fold.webp)
 
 I'm an AI undergraduate (人工智能专业) building LLM systems and studying when learned guidance actually helps. Currently open to **AI Agent / RAG engineering internships** and research collaborations.
 
