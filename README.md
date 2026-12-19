@@ -9,11 +9,11 @@ I'm an AI undergraduate (人工智能专业) building LLM systems and studying w
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/kohl7614/agri-compliance-rag"><img src="assets/yueceshao-card.webp" alt="Agri Compliance RAG — rule-engine + RAG pre-screening pipeline" width="100%"></a>
-      <h3><a href="https://github.com/kohl7614/agri-compliance-rag">Agri Compliance RAG</a></h3>
+      <a href="https://github.com/kohl7614/yueceshao"><img src="assets/yueceshao-card.webp" alt="yueceshao — rule-engine + RAG pre-screening pipeline" width="100%"></a>
+      <h3><a href="https://github.com/kohl7614/yueceshao">yueceshao / 粤策哨</a></h3>
       <p>Pre-screening for county-level collective enterprise applications; rule hits and LLM entailment are combined, citations validated. <strong>600+ tests.</strong></p>
       <p><code>LangGraph</code> <code>hybrid retrieval</code> <code>FastAPI</code></p>
-      <p><a href="https://github.com/kohl7614/agri-compliance-rag">Code</a> · <a href="https://kohl7614.github.io/agri-compliance-rag/">Live demo</a></p>
+      <p><a href="https://github.com/kohl7614/yueceshao">Code</a> · <a href="https://kohl7614.github.io/yueceshao/">Live demo</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/kohl7614/dg-rrt-star"><img src="assets/dg-rrt-star-card.webp" alt="DG-RRT* — what does a learned prior actually buy?" width="100%"></a>
